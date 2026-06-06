@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mam-mayotte.com/sitemap.xml
